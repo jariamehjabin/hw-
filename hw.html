@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Profile - Jariya Mehjabin</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f0f4f8;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+        }
+        .profile-card {
+            background-color: #ffffff;
+            width: 350px;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+        h2 {
+            color: #2c3e50;
+            margin-top: 0;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 10px;
+        }
+        .info-list {
+            text-align: left;
+            margin: 20px 0;
+            font-size: 16px;
+            color: #333;
+        }
+        .info-list p {
+            margin: 10px 0;
+            padding: 8px 12px;
+            background-color: #f8f9fa;
+            border-left: 4px solid #3498db;
+            border-radius: 4px;
+        }
+        .info-list strong {
+            color: #2c3e50;
+        }
+        .photo-section {
+            margin-top: 20px;
+        }
+        .photo-section img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 10px;
+            border: 1px solid #ddd;
+            margin-bottom: 15px;
+        }
+        .pin-link {
+            display: inline-block;
+            text-decoration: none;
+            background-color: #e60023;
+            color: #ffffff;
+            padding: 10px 20px;
+            border-radius: 25px;
+            font-weight: bold;
+            font-size: 14px;
+            transition: background-color 0.3s ease;
+        }
+        .pin-link:hover {
+            background-color: #ad081b;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="profile-card">
+        <h2>Student Information</h2>
+        
+        <div class="info-list">
+            <p><strong>Name:</strong> Jariya Mehjabin</p>
+            <p><strong>Roll:</strong> 541</p>
+            <p><strong>Class:</strong> 11</p>
+            <p><strong>Form:</strong> Shapla</p>
+        </div>
+
+        <div class="photo-section">
+            <!-- Replace the src below with the direct image URL (.jpg/.png) if the Pinterest link doesn't render as a raw image -->
+            <img src="https://pin.it/60JMG6mNP" alt="Student Photo" onerror="this.style.display='none'">
+            <br>
+            <a href="https://pin.it/60JMG6mNP" target="_blank" class="pin-link">View Photo on Pinterest</a>
+        </div>
+    </div>
+
+</body>
+</html>
